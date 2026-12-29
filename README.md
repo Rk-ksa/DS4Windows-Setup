@@ -9,7 +9,7 @@ This release packages the DS4Windows 3.3.3 x64 application in a per-user Windows
 
 ## Install
 
-1. Download `DS4Windows-3.3.3-x64-Setup.exe` from Releases.
+1. Download `DS4Windows-3.3.3-x64-Setup.exe` from the repository's main page.
 2. Run it. It installs DS4Windows for the current Windows user and creates Desktop and Start Menu shortcuts.
 3. Launch DS4Windows. Follow its welcome screen to install ViGEmBus if prompted. HidHide and FakerInput are optional.
 
