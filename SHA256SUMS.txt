@@ -1,1 +1,1 @@
-b18870a3ce9ea2ce60451f5f6698cd5b1d3564f2e3c580ae7c568d4113534ec9  DS4Windows-3.3.3-x64-Setup.exe
+79ae2dcd11d47ad7096439c5e9104fa1d7eff4392cae612aa93e558b8f8ab858  DS4Windows-3.3.3-x64-Setup.exe

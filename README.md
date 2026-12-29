@@ -1,6 +1,6 @@
 # DS4Windows 3.3.3 x64 Setup (Unofficial)
 
-This release packages the DS4Windows 3.3.3 x64 application in a per-user Windows installer.
+This package installs the DS4Windows 3.3.3 x64 application for the current Windows user.
 
 ## Requirements
 
@@ -10,10 +10,11 @@ This release packages the DS4Windows 3.3.3 x64 application in a per-user Windows
 ## Install
 
 1. Download `DS4Windows-3.3.3-x64-Setup.exe` from the repository's main page.
-2. Run it. It installs DS4Windows for the current Windows user and creates Desktop and Start Menu shortcuts.
+2. Run it. It installs to `%LocalAppData%\Programs\DS4Windows`, creates Desktop and Start Menu shortcuts, and registers an uninstall entry under Windows Apps.
 3. Launch DS4Windows. Follow its welcome screen to install ViGEmBus if prompted. HidHide and FakerInput are optional.
+4. To remove it, open **Settings → Apps → Installed apps** and uninstall **DS4Windows 3.3.3 (Unofficial)**.
 
-The installer does not include the .NET runtime. It includes the complete DS4Windows application files and creates an uninstall entry. Personal profiles and logs from the build computer are not included.
+The installer does not include the .NET runtime. Personal profiles, settings, and logs from the build computer are not included. Uninstalling the app preserves the current user's DS4Windows settings in `%AppData%\DS4Windows`.
 
 ## Source and license
 
