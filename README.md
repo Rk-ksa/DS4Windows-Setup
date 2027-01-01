@@ -1,25 +1,21 @@
-# DS4Windows 3.3.3 x64 Setup (Unofficial)
+# DS4Windows 3.5 Calendar Fix
 
-This package installs the DS4Windows 3.3.3 x64 application for the current Windows user.
+نسخة غير رسمية من فرع DS4Windows 3.5 مع إصلاح حفظ التاريخ عند استخدام تقويم أم القرى أو التقويم الفارسي. لا تغيّر لغة ويندوز أو إعدادات المنطقة. تتضمن بيئة .NET اللازمة لتشغيل التطبيق على Windows x64.
 
-## Requirements
+## التثبيت
 
-- Windows 10 or 11, 64-bit.
-- Microsoft .NET 8 Desktop Runtime, x64. If it is missing, install it from the [official Microsoft download page](https://dotnet.microsoft.com/download/dotnet/8.0).
+1. نزّل `DS4Windows-3.5-Calendar-Setup.exe` وشغّله.
+2. افتح DS4Windows من اختصار سطح المكتب أو قائمة Start.
+3. اختر نوع يد التحكم في شاشة التشغيل الأول. ثبّت ViGEmBus إذا طلبه البرنامج، ثم أعد تشغيل ويندوز إذا طلب المثبّت ذلك.
 
-## Install
+أغلق النسخة القديمة قبل التثبيت. المثبّت لا يحذف ملفات إعدادات المستخدم. إذا كنت قد غيّرت تنسيق المنطقة لتشغيل النسخة القديمة، يمكنك إعادته إلى ما كان عليه.
 
-1. Download `DS4Windows-3.3.3-x64-Setup.exe` from the repository's main page.
-2. Run it. It installs to `%LocalAppData%\Programs\DS4Windows`, creates Desktop and Start Menu shortcuts, and registers an uninstall entry under Windows Apps.
-3. Launch DS4Windows. Follow its welcome screen to install ViGEmBus if prompted. HidHide and FakerInput are optional.
-4. To remove it, open **Settings → Apps → Installed apps** and uninstall **DS4Windows 3.3.3 (Unofficial)**.
+## English
 
-The installer does not include the .NET runtime. Personal profiles, settings, and logs from the build computer are not included. Uninstalling the app preserves the current user's DS4Windows settings in `%AppData%\DS4Windows`.
+This unofficial build is based on the DS4Windows 3.5 fork. It fixes the settings date serialization crash with non-Gregorian calendars and leaves Windows language and region settings unchanged. The x64 installer includes the .NET runtime. ViGEmBus may still need to be installed when prompted. HidHide and FakerInput are optional.
 
 ## Source and license
 
-DS4Windows is licensed under GPL-3.0. See the [upstream source and releases](https://github.com/ds4windowsapp/DS4Windows/releases) and the [full GPL-3.0 license](https://www.gnu.org/licenses/gpl-3.0.txt). This is an unofficial installer package and is not an official DS4Windows release.
+DS4Windows is licensed under GPL-3.0. The complete corresponding source, the calendar change and packaging scripts are in `DS4Windows-3.5-Calendar-Source.zip`. The upstream source is [ds4windowsapp/DS4Windows](https://github.com/ds4windowsapp/DS4Windows/tree/43c4aed36110f0f81d9f61c772804aecf0a54f68). License and notices are included in the source and installed application.
 
-## Integrity
-
-See `SHA256SUMS.txt` for the installer checksum.
+To rebuild, extract the source archive, install the .NET 8 SDK, and run `packaging/build.ps1` in PowerShell on Windows. The script creates an `artifacts` directory. See `SHA256SUMS.txt` for file hashes.
